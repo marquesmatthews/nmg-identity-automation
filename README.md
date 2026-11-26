@@ -4,21 +4,26 @@ PowerShell tooling for identity lifecycle management, built for
 Northstar Medical Group.
 
 ## The Problem
-Northstar did not have an automated way to track accounts belonging to former employees.
-One employee was responsible for notifying IT whenever someone left the company. 
-Once she retired, those notifications stopped, and some accounts went unnoticed for 102 days
 
-A manual review found 23 inactive accounts and took 11 hours over four days. 
-The process also could not identify accounts belonging to employees who left without being reported, 
-contractors who were never added to payroll, or service accounts that were not assigned to actual employees.
+Northstar's offboarding depended on one person emailing IT when someone left. When she retired, the emails stopped, and for 102 days nobody noticed that accounts were still active with no one behind them.
 
-## The Approach
+The manual cleanup found 23 stale accounts and took 11 hours over four days. It also missed accounts that records don't cover:
 
-Instead of relying on payroll records or employee paperwork, I used PowerShell to query Active Directory directly. 
-I checked the last time each account authenticated with the domain controller. 
-This gave me a way to identify accounts that had not been used recently without depending on employee records being updated or names matching across different systems.
+- Employees who left without anyone recording it.
+- Contractors who were never on payroll.
+- Service accounts that were never assigned to a person.
 
+## The Solution
 
+Instead of trusting HR records, I wrote PowerShell tools that ask Active Directory which accounts haven't signed in recently.
+
+Then I built a safe way to offboard them:
+
+1. Check the HR list against Active Directory.
+2. Get written approval from a person.
+3. Do a dry run first.
+4. Run it, rolling back any account that fails.
+5. Save a record of what each account could access.
 
 
 
