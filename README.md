@@ -4,14 +4,8 @@ PowerShell tooling for identity lifecycle management, built for
 Northstar Medical Group.
 
 ## The Problem
+Northstar had no formal system for tracking employee departures. IT depended on receiving an email from one employee whenever someone left. Once she retired, that communication stopped, and nobody caught the gap for 102 days.By the time the issue was addressed, 23 inactive accounts had been found. Reviewing them manually took 11 hours over four days.
 
-Northstar's offboarding depended on one person emailing IT when someone left. When she retired, the emails stopped, and for 102 days nobody noticed that accounts were still active with no one behind them.
-
-The manual cleanup found 23 stale accounts and took 11 hours over four days. It also missed accounts that records don't cover:
-
-- Employees who left without anyone recording it.
-- Contractors who were never on payroll.
-- Service accounts that were never assigned to a person.
 
 
 
