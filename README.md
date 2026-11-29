@@ -17,16 +17,7 @@ The manual cleanup found 23 stale accounts and took 11 hours over four days. It 
 
 ## The Solution
 
-Instead of trusting HR records, I wrote PowerShell tools that ask Active Directory which accounts haven't signed in recently.
-
-Then I built a safe way to offboard them:
-
-1. Check the HR list against Active Directory.
-2. Get written approval from a person.
-3. Do a dry run first.
-4. Run it, rolling back any account that fails.
-5. Save a record of what each account could access.
-
+Instead of relying on HR records, I built PowerShell tools to query the domain controller, identify inactive accounts, and find accounts that may have been overlooked.
 
 
 ## Before you start
