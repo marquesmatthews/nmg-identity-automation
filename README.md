@@ -12,8 +12,8 @@ The manual cleanup found 23 stale accounts and took 11 hours over four days. It 
 - Employees who left without anyone recording it.
 - Contractors who were never on payroll.
 - Service accounts that were never assigned to a person.
-<<<<<<< HEAD
-=======
+
+
 
 ## The Solution
 
@@ -26,7 +26,7 @@ Then I built a safe way to offboard them:
 3. Do a dry run first.
 4. Run it, rolling back any account that fails.
 5. Save a record of what each account could access.
->>>>>>> 2248fa84021809d46fb9843f67156b2076c519d9
+
 
 ## The Solution
 
