@@ -2,7 +2,7 @@
 
 PowerShell tooling for identity lifecycle management, built for
 Northstar Medical Group.
-
+https://www.loom.com/share/b3cba54399ed43a286c8c08e5d6bd675
 ## The Problem
 Northstar had no formal system for tracking employee departures. IT depended on receiving an email from one employee whenever someone left. Once she retired, that communication stopped, and nobody caught the gap for 102 days.By the time the issue was addressed, 23 inactive accounts had been found. Reviewing them manually took 11 hours over four days.
 
